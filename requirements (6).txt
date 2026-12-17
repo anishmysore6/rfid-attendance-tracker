@@ -1,0 +1,7 @@
+# RFID Attendance Tracker dependencies
+#
+# colorama is OPTIONAL: it makes the colors render correctly on Windows.
+# Without it, attendance.py still runs, just in plain text.
+#
+# Everything else (sqlite3, os, sys, time, datetime) is built into Python.
+colorama>=0.4.6
