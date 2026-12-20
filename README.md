@@ -1,4 +1,4 @@
-# RFID Attendance Tracker
+# RFID Attendance Tracker 💳
 
 A colorful command-line attendance system for a class. Students register
 with their name and an RFID card, then tap the card to be marked present.
